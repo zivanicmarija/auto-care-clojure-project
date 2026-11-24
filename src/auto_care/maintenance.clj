@@ -1,7 +1,5 @@
 (ns auto-care.maintenance)
 
-;; MAINTENANCE DATA:
-
 (def maintenance-tasks
   [{:name "Oil change"
     :km-since-service 2000
@@ -22,8 +20,6 @@
     :responsibility "Mechanic"}])
 
 
-;; MAINTENANCE FUNCTIONS:
-
 (defn task-due? [task]
   (>= (:km-since-service task)
       (:interval task)))
@@ -40,11 +36,9 @@
         (str "Maintenance is overdue by " (- remaining) "km."))
       (str "Maintenance is due in: " remaining "km."))))
 
-;; Returns only maintenance tasks that are due
 (defn due-tasks [tasks]
   (filter task-due? tasks))
 
-;; Checks whether at least one maintenance task is due
 (defn any-due? [tasks]
   (some task-due? tasks))
 

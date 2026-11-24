@@ -5,6 +5,8 @@
             :url "https://www.eclipse.org/legal/epl-2.0/"}
   :dependencies [[org.clojure/clojure "1.12.2"]]
 
+  :main auto-care.core
+
   :plugins [[lein-midje "3.2.2"]]
 
   :profiles {:dev {:dependencies [[midje "1.10.10"]]}}

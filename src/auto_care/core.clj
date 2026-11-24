@@ -1,5 +1,4 @@
-(ns auto-care.core
-  (:require [auto-care.maintenance :as maintenance]))
+(ns auto-care.core)
 
-(println "Maintenance overview:")
-(println (maintenance/maintenance-overview maintenance/maintenance-tasks))
+(defn -main [& args]
+  (println "Welcome to Auto Care!"))
